@@ -1,1 +1,2 @@
 Hello, I am learning Git from scratch.
+I pushed my first commit to GitHub.
